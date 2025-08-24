@@ -8,7 +8,6 @@ using UnityEngine;
 [System.Serializable]
 public struct Tools
 {
-    public int Name;
     public int Rarity;
     public GameObject Prefab;
 }
