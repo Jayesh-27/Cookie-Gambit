@@ -1071,8 +1071,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04c930ac8055f16418a2c2cbfe7905b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerManager
-  clickableTags:
-  - Cookie Inspector
-  - Mischief Detector
+  ToolsClickableTags:
+  - CookieInspector
+  CookiesClickableTags:
+  - NormalCookie
+  - PosionCookie
   S_GameManager: {fileID: 0}
   isTurn: 0
+  SelectedObject: {fileID: 0}
