@@ -256,7 +256,7 @@ Transform:
   m_GameObject: {fileID: 153407879}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.1805, z: -0.66}
+  m_LocalPosition: {x: 0, y: 1.1805, z: 0.7}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -472,7 +472,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60.000004
+  field of view: 40
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -2275,7 +2275,6 @@ MonoBehaviour:
   - {fileID: 2008554901}
   - {fileID: 938186470}
   spawn: 0
-  n: 2
 --- !u!1 &1760673089
 GameObject:
   m_ObjectHideFlags: 0
@@ -2472,7 +2471,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9097903130673273708}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 1.75}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -2480,7 +2479,7 @@ Transform:
   - {fileID: 5956581372544399114}
   - {fileID: 153407880}
   m_Father: {fileID: 289171770}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!4 &823343123044675297
 Transform:
   m_ObjectHideFlags: 0
@@ -2534,13 +2533,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8944437921488639575}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 372800458800278093}
-  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &6001113490354747806
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2565,7 +2564,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 60.000004
+    FieldOfView: 40
     OrthographicSize: 5
     NearClipPlane: 0.3
     FarClipPlane: 1000
@@ -2610,6 +2609,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5956581372544399114}
   - component: {fileID: 6001113490354747806}
+  - component: {fileID: 8944437921488639576}
   m_Layer: 0
   m_Name: Player CinemachineCamera
   m_TagString: Untagged
@@ -2617,6 +2617,21 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &8944437921488639576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8944437921488639575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa73d525a1a47974da8ab64c3a7352ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  smoothness: 6
+  startDelay: 0.025
+  maxZRotation: 15
 --- !u!1 &9097903130673273708
 GameObject:
   m_ObjectHideFlags: 0
