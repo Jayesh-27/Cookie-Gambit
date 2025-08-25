@@ -6,6 +6,11 @@ TagManager:
   tags:
   - EmptySlot
   - NotEmpty
+  - Mischief Detector
+  - GameManager
+  - CookieInspector
+  - Cookie Inspector
+  - NormalCookie
   layers:
   - Default
   - TransparentFX

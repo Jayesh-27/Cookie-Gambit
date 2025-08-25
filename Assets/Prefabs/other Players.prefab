@@ -55,7 +55,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6360406766465031588
 Transform:
   m_ObjectHideFlags: 0
@@ -198,7 +198,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2504268930463527602
 Transform:
   m_ObjectHideFlags: 0
@@ -373,7 +373,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7233826649633015327
 Transform:
   m_ObjectHideFlags: 0
@@ -516,7 +516,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &8732401763506711981
 Transform:
   m_ObjectHideFlags: 0
@@ -627,7 +627,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2096219087541371460
 Transform:
   m_ObjectHideFlags: 0
@@ -802,7 +802,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &583490267740623013
 Transform:
   m_ObjectHideFlags: 0
@@ -941,14 +941,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayersToolsManager
   tools:
-  - Rarity: 25
-    Prefab: {fileID: 5717355613166103732, guid: 44ef14613b9a21b43bb2bd240fdc876a, type: 3}
-  - Rarity: 50
-    Prefab: {fileID: 6958059321370169866, guid: 8c041b581807aa445ab27bd5e390f281, type: 3}
-  - Rarity: 75
-    Prefab: {fileID: 5813766687778708072, guid: 13d84e79edef8c04e84f551b392b6aa4, type: 3}
   - Rarity: 100
+    Prefab: {fileID: 5717355613166103732, guid: 44ef14613b9a21b43bb2bd240fdc876a, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 7354036657982749082, guid: 13d84e79edef8c04e84f551b392b6aa4, type: 3}
+  - Rarity: 0
     Prefab: {fileID: 7354036657982749082, guid: e8ea52c239f65cf43b3aac3a76bddbeb, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 7354036657982749082, guid: 8c041b581807aa445ab27bd5e390f281, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 7354036657982749082, guid: e3b0594035d4dab4d9b02bb68d828d6e, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 5717355613166103732, guid: b852357c99d78ef46a9929ec5bf9cc6d, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 5717355613166103732, guid: 0a7b946c09721ab41bf6714036d9633b, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 7354036657982749082, guid: abf982bb925ed8046a2ed86c390db711, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 7354036657982749082, guid: cd77346a24a2988478a63977c340d250, type: 3}
   toolsPositions:
   - {fileID: 3983348578189697121}
   - {fileID: 4789438075348677243}

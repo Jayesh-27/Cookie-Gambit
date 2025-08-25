@@ -15,8 +15,6 @@ public class PlayerToolManager : MonoBehaviour
 {
     [SerializeField] private Tools[] tools;
     [SerializeField] private GameObject[] toolsPositions;
-    [SerializeField] private bool spawn = false;
-    [SerializeField] private int n = 2;
     public void AddTools(int n)         // checking for free slots
     {
         for (int i = 0; i < n; i++)     // adding N tools
@@ -32,6 +30,7 @@ public class PlayerToolManager : MonoBehaviour
                 if ((j + 1) == toolsPositions.Length)
                     return;
             }
+            
             int RandomInt = Random.Range(0, 100);
             for (int j = 0; j < tools.Length; j++)      // selecting which tool to add
             {
@@ -42,15 +41,6 @@ public class PlayerToolManager : MonoBehaviour
                     break;
                 }
             }
-        }
-    }
-
-    void Update()
-    {
-        if (spawn)
-        {
-            AddTools(n);
-            spawn = false;
         }
     }
 }

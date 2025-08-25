@@ -29,6 +29,9 @@ public class GameManager : MonoBehaviour
     }
     void GivePlayerTools(int n)
     {
-
+        for (int i = 0; i < Players.Length; i++)
+        {
+            Players[i].GetComponent<PlayerToolManager>().AddTools(n);
+        }
     }
 }
