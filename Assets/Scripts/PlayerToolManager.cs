@@ -11,7 +11,7 @@ public struct Tools
     public int Rarity;
     public GameObject Prefab;
 }
-public class PlayersToolsManager : MonoBehaviour
+public class PlayerToolManager : MonoBehaviour
 {
     [SerializeField] private Tools[] tools;
     [SerializeField] private GameObject[] toolsPositions;
