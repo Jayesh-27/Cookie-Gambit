@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class CookieInfo : MonoBehaviour, ICookie
 {
-    [SerializeField] private PlayerManager S_PlayerManager;
+    [SerializeField] private ShubhamPlayerManager S_PlayerManager;
 
     public enum CookieType { Normal, Poison, Healing, Golden }
     public enum CookieEffect { None, Poison, Healing, Immutable }
@@ -22,7 +22,7 @@ public class CookieInfo : MonoBehaviour, ICookie
 
     public void ClickedOnCookie()
     {
-        S_PlayerManager = FindFirstObjectByType<PlayerManager>();
+        S_PlayerManager = FindFirstObjectByType<ShubhamPlayerManager>();
 
         if (S_PlayerManager != null && S_PlayerManager.SelectedObject != null)
         {
