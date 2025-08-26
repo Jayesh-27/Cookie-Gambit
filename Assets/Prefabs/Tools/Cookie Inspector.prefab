@@ -57,8 +57,13 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
+<<<<<<< Updated upstream
   m_Size: {x: 2.0241323, y: 4.058973, z: 1}
   m_Center: {x: 0.019916214, y: -1.0229057, z: 0}
+=======
+  m_Size: {x: 2.056028, y: 4.264206, z: 0.5787852}
+  m_Center: {x: -0.0000004676408, y: -1.1112236, z: -0.08329349}
+>>>>>>> Stashed changes
 --- !u!33 &316670421396127204
 MeshFilter:
   m_ObjectHideFlags: 0

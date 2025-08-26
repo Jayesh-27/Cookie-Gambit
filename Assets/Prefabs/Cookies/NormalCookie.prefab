@@ -125,3 +125,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97029e75c1719704c809e771548888d2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+<<<<<<< Updated upstream
+=======
+  S_PlayerManager: {fileID: 0}
+  cookieType: 0
+  cookieEffect: 0
+--- !u!114 &-3090513465119506126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3264997633195729337}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2210b001c693d484fa1a277071f8f949, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CookieInfo
+  S_PlayerManager: {fileID: 0}
+  cookieType: 0
+  cookieEffect: 0
+>>>>>>> Stashed changes

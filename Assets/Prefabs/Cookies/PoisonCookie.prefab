@@ -13,8 +13,13 @@ GameObject:
   - component: {fileID: 939970036313893478}
   - component: {fileID: 8269817016763464692}
   m_Layer: 0
+<<<<<<<< Updated upstream:Assets/Prefabs/Cookies/PoisonCookie.prefab
   m_Name: PoisonCookie
   m_TagString: Untagged
+========
+  m_Name: PoisonPotion
+  m_TagString: PoisonPotion
+>>>>>>>> Stashed changes:Assets/Prefabs/Cookies/PoisonPotion.prefab
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
