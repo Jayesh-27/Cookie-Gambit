@@ -208,9 +208,9 @@ MonoBehaviour:
   cookies:
   - Rarity: 100
     Prefab: {fileID: 3264997633195729337, guid: eb01529a92a55e24481020086b7547ca, type: 3}
-  - Rarity: 0
+  - Rarity: 66
     Prefab: {fileID: 1781602938422032868, guid: 8057005d18c8e4847b27eb1f2d73f217, type: 3}
-  - Rarity: 0
+  - Rarity: 100
     Prefab: {fileID: 4262544753925019590, guid: cc6a9df2d2e640141a157b9c8935f937, type: 3}
   CookiesPositions:
   - {fileID: 577043153}
