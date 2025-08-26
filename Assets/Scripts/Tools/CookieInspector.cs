@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class CookieInspector : MonoBehaviour
 {
@@ -8,43 +8,84 @@ public class CookieInspector : MonoBehaviour
     private float rotateSpeed = 5f;
 
     private bool movingToCookie = false;
+    private bool returning = false;
 
-    [SerializeField] private TypewriterEffect typewriter; // drag into Inspector
+    private Vector3 originalPos;
+    private Quaternion originalRot;
 
-    // Called when CookieClicked/NormalCookie sends the cookie object
+    private TypewriterEffect typewriter;
+
+    void Awake()
+    {
+        // Save starting position/rotation
+        originalPos = transform.position;
+        originalRot = transform.rotation;
+
+        typewriter = GetComponent<TypewriterEffect>();
+        if (typewriter == null)
+        {
+            Debug.LogError("No TypewriterEffect found on CookieInspector GameObject!");
+        }
+    }
+
     public void ToolUsed(GameObject cookie)
     {
         if (cookie == null) return;
 
-        // Start moving tool
         targetCookie = cookie.transform;
         movingToCookie = true;
 
-        // Get cookie description via ICookie
         ICookie cookieInfo = cookie.GetComponent<ICookie>();
         if (cookieInfo != null && typewriter != null)
         {
-            typewriter.StartTyping(cookieInfo.GetDescription());
+            Debug.Log("Typing: " + cookieInfo.GetDescription());
+
+            // overwrite stringArray with only this description
+            typewriter.stringArray = new string[] { cookieInfo.GetDescription() };
+
+            typewriter.OnTypingComplete += ResetPos;
+            typewriter.StopAllCoroutines();
+            typewriter.EndCheck();
         }
     }
 
     void Update()
     {
+        // Move to cookie
         if (movingToCookie && targetCookie != null)
         {
-            // Smoothly move towards cookie
             Vector3 targetPos = targetCookie.position + hoverOffset;
             transform.position = Vector3.Lerp(transform.position, targetPos, Time.deltaTime * moveSpeed);
 
-            // Smoothly rotate to face cookie
             Quaternion targetRot = Quaternion.LookRotation(targetCookie.position - transform.position);
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRot, Time.deltaTime * rotateSpeed);
 
-            // Stop moving once close enough
             if (Vector3.Distance(transform.position, targetPos) < 0.01f)
             {
                 movingToCookie = false;
             }
         }
+
+        // Return to original position
+        if (returning)
+        {
+            transform.position = Vector3.Lerp(transform.position, originalPos, Time.deltaTime * moveSpeed);
+            transform.rotation = Quaternion.Slerp(transform.rotation, originalRot, Time.deltaTime * rotateSpeed);
+
+            if (Vector3.Distance(transform.position, originalPos) < 0.01f)
+            {
+                returning = false;
+                Destroy(gameObject); // ✅ destroy after returning
+            }
+        }
+    }
+
+    private void ResetPos()
+    {
+        Debug.Log("✅ Typing finished!");
+        typewriter.OnTypingComplete -= ResetPos;
+
+        // Start returning
+        returning = true;
     }
 }
