@@ -75,7 +75,7 @@ public class CookieInfo : MonoBehaviour, ICookie
                 Debug.Log($"{cookieType} cookie effect changed to Healing!");
                 break;
 
-            case "immutale":
+            case "immutable":
                 cookieEffect = CookieEffect.Immutable;
                 Debug.Log($"{cookieType} cookie is now immutable. No future changes allowed!");
                 break;
