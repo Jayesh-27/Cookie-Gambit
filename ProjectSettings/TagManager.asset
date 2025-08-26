@@ -11,6 +11,7 @@ TagManager:
   - CookieInspector
   - Cookie Inspector
   - NormalCookie
+  - PoisonPotion
   layers:
   - Default
   - TransparentFX

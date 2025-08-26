@@ -1034,11 +1034,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayersToolsManager
   tools:
-  - Rarity: 100
+  - Rarity: 0
     Prefab: {fileID: 5717355613166103732, guid: 44ef14613b9a21b43bb2bd240fdc876a, type: 3}
   - Rarity: 0
     Prefab: {fileID: 7354036657982749082, guid: 13d84e79edef8c04e84f551b392b6aa4, type: 3}
-  - Rarity: 0
+  - Rarity: 100
     Prefab: {fileID: 7354036657982749082, guid: e8ea52c239f65cf43b3aac3a76bddbeb, type: 3}
   - Rarity: 0
     Prefab: {fileID: 7354036657982749082, guid: 8c041b581807aa445ab27bd5e390f281, type: 3}

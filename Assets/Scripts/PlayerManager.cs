@@ -6,7 +6,8 @@ public class PlayerManager : MonoBehaviour
     [SerializeField]
     private string[] ToolsClickableTags = new string[]
     {
-        "CookieInspector"
+        "CookieInspector",
+        "PoisonPotion"
     };
     [SerializeField]
     private string[] CookiesClickableTags = new string[]
