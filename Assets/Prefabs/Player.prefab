@@ -1073,6 +1073,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerManager
   ToolsClickableTags:
   - CookieInspector
+  - PoisonPotion
   CookiesClickableTags:
   - NormalCookie
   - PosionCookie

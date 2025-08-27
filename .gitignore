@@ -42,6 +42,7 @@ ExportedObj/
 .consulo/
 *.csproj
 *.unityproj
+*.dwlt
 *.sln
 *.suo
 *.tmp
@@ -95,5 +96,9 @@ InitTestScene*.unity*
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
 
+
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+UserSettings/Layouts/default-6000.dwlt
+
