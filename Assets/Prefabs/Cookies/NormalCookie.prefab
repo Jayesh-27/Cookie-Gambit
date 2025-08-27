@@ -143,4 +143,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CookieInfo
   S_PlayerManager: {fileID: 0}
   cookieType: 0
-  cookieEffect: 2
+  cookieEffect: 0
