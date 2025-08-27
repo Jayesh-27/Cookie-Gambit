@@ -120,7 +120,9 @@ public class SwapTool : MonoBehaviour
 
         IsSwapComplete = true; // Set to true after animation finishes
         isAnimating = false; // Animation finished
+
         ResetTool(); // Reset for next use
+        Destroy(gameObject);
     }
 
     public void ResetTool()
