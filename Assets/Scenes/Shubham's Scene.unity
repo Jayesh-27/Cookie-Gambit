@@ -1519,11 +1519,11 @@ MonoBehaviour:
   AddCookiesFrom: 4
   AddCookiesTill: 8
   cookies:
-  - Rarity: 33
+  - Rarity: 100
     Prefab: {fileID: 3264997633195729337, guid: eb01529a92a55e24481020086b7547ca, type: 3}
   - Rarity: 66
     Prefab: {fileID: 1781602938422032868, guid: 8057005d18c8e4847b27eb1f2d73f217, type: 3}
-  - Rarity: 100
+  - Rarity: 33
     Prefab: {fileID: 4262544753925019590, guid: cc6a9df2d2e640141a157b9c8935f937, type: 3}
   CookiesPositions:
   - {fileID: 8787560826030009306}
@@ -1597,7 +1597,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db2cbc2fdd305fb488812f3a873ab8f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  PlayerPrefab: {fileID: 8836196843744028417, guid: d4b76ca50ed572e43bb82ea65179be53, type: 3}
+  PlayerPrefab: {fileID: 8836196843744028417, guid: 2ee17be46abca2f49b8675b8fc4e687c, type: 3}
   OtherPlayerPrefab: {fileID: 8836196843744028417, guid: 3c60c85e3954a314a87af61802d24480, type: 3}
   Players: []
   PlayerPositions:

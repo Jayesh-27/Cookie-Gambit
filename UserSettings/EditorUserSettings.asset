@@ -5,15 +5,12 @@ EditorUserSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 4
   m_ConfigSettings:
-<<<<<<< Updated upstream
-=======
     RecentlyUsedSceneGuid-0:
       value: 050903045554595d590b0a7343775a4441164b292e2b7f67782f4d63b0e66739
       flags: 0
     RecentlyUsedSceneGuid-1:
       value: 500457575d045f5858085a7a13770c44154f492f7d7971642b2d4963bbb5303a
       flags: 0
->>>>>>> Stashed changes
     vcSharedLogLevel:
       value: 0000ce
       flags: 0

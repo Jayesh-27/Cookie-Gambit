@@ -1034,8 +1034,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayersToolsManager
   tools:
-  - Rarity: 100
-    Prefab: {fileID: 7354036657982749082, guid: 8d31a75c2c8b5e64eafbdb2435c0ccb4, type: 3}
+  - Rarity: 0
+    Prefab: {fileID: 7354036657982749082, guid: e8ea52c239f65cf43b3aac3a76bddbeb, type: 3}
   - Rarity: 0
     Prefab: {fileID: 7354036657982749082, guid: 13d84e79edef8c04e84f551b392b6aa4, type: 3}
   - Rarity: 0
@@ -1048,7 +1048,7 @@ MonoBehaviour:
     Prefab: {fileID: 5717355613166103732, guid: b852357c99d78ef46a9929ec5bf9cc6d, type: 3}
   - Rarity: 0
     Prefab: {fileID: 5717355613166103732, guid: 0a7b946c09721ab41bf6714036d9633b, type: 3}
-  - Rarity: 50
+  - Rarity: 100
     Prefab: {fileID: 7354036657982749082, guid: abf982bb925ed8046a2ed86c390db711, type: 3}
   - Rarity: 0
     Prefab: {fileID: 7354036657982749082, guid: cd77346a24a2988478a63977c340d250, type: 3}
