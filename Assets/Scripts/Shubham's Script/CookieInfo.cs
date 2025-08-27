@@ -18,6 +18,10 @@ public class CookieInfo : MonoBehaviour, ICookie
         {
             cookieEffect = CookieEffect.Immutable;
         }
+        else
+        {
+            cookieEffect = CookieEffect.None;
+        }
     }
 
     public void ClickedOnCookie()
@@ -36,11 +40,6 @@ public class CookieInfo : MonoBehaviour, ICookie
             Debug.LogError("PlayerManager or SelectedObject is null!");
         }
     }
-
-    /// <summary>
-    /// Apply effect dynamically from string input (e.g., "Poison", "Healing", "Immutable").
-    /// Will ignore if current effect is Immutable.
-    /// </summary>
     public void ApplyEffect(string effect)
     {
         if (cookieEffect == CookieEffect.Immutable)
@@ -89,6 +88,6 @@ public class CookieInfo : MonoBehaviour, ICookie
 
     public string GetDescription()
     {
-        return $"This cookie is {cookieType} with effect {cookieEffect}.";
+        return $"This cookie is {cookieType}";
     }
 }
