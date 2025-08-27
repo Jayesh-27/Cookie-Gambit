@@ -27,6 +27,7 @@ ExportedObj/
 .consulo/
 *.csproj
 *.unityproj
+*.dwlt
 *.sln
 *.suo
 *.tmp
