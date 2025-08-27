@@ -27,6 +27,7 @@ ExportedObj/
 .consulo/
 *.csproj
 *.unityproj
+*.dwlt
 *.sln
 *.suo
 *.tmp
@@ -56,3 +57,4 @@ sysinfo.txt
 crashlytics-build.properties
 
 
+UserSettings/Layouts/default-6000.dwlt
