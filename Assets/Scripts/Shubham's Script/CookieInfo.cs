@@ -9,12 +9,13 @@ public class CookieInfo : MonoBehaviour, ICookie
     public enum CookieEffect { None, Poison, Healing, Immutable }
 
     [Header("Cookie Properties")]
-    [SerializeField] private CookieType cookieType = CookieType.Normal;
-    [SerializeField] private CookieEffect cookieEffect = CookieEffect.None;
+    [SerializeField] public CookieType cookieType = CookieType.Normal;
+    [SerializeField] public CookieEffect cookieEffect = CookieEffect.None;
 
     private void Awake()
     {
-        S_PlayerManager = FindFirstObjectByType<PlayerManager>();
+        if(S_PlayerManager == null)
+            S_PlayerManager = FindFirstObjectByType<PlayerManager>();
         // Golden cookies are always immutable by default
         if (cookieType == CookieType.Golden)
         {
@@ -28,6 +29,8 @@ public class CookieInfo : MonoBehaviour, ICookie
 
     public void ClickedOnCookie()
     {
+        if(S_PlayerManager == null)
+            S_PlayerManager = FindFirstObjectByType<PlayerManager>();
         if (S_PlayerManager != null && S_PlayerManager.SelectedObject != null)
         {
             // Pass the cookie gameObject to the selected tool
@@ -38,10 +41,17 @@ public class CookieInfo : MonoBehaviour, ICookie
         else
         {
             Debug.LogError("PlayerManager or SelectedObject is null!");
+            if (S_PlayerManager == null)
+                Debug.LogError("PlayerManager is null!");
+            else
+                Debug.LogError("SelectedObject is null!");
         }
     }
     public void EatCookie()
     {
+        if(S_PlayerManager == null)
+            S_PlayerManager = FindFirstObjectByType<PlayerManager>();
+        
         int health = 0;
         if (cookieType == CookieType.Golden)
         {

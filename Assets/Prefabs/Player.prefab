@@ -1078,7 +1078,8 @@ MonoBehaviour:
   - SwapTool
   CookiesClickableTags:
   - NormalCookie
-  - PosionCookie
+  - PoisonCookie
+  health: 4
   S_GameManager: {fileID: 0}
   isTurn: 1
   SelectedObject: {fileID: 0}

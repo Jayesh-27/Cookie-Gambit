@@ -1129,7 +1129,7 @@ MonoBehaviour:
   - {fileID: 583175240}
   NumberOfPlayers: 4
   RoundNumber: 1
-  isFirstPhase: 1
+  isFirstPhase: 0
 --- !u!4 &814148975
 Transform:
   m_ObjectHideFlags: 0

@@ -12,6 +12,7 @@ TagManager:
   - GameManager
   - NotEmpty
   - CookieInspector
+  - PoisonCookie
   layers:
   - Default
   - TransparentFX

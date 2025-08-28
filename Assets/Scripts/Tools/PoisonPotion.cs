@@ -26,7 +26,7 @@ public class PoisonPotion : MonoBehaviour
     {
         // Save starting position/rotation
         originalPos = transform.position;
-        originalRot = transform.rotation;
+        originalRot = transform.rotation;        
 
         typewriter = GetComponent<TypewriterEffect>();
         if (typewriter == null)
@@ -38,8 +38,7 @@ public class PoisonPotion : MonoBehaviour
     public void ToolUsed(GameObject cookie)
     {
         if (cookie == null) return;
-        cookieInfo = GetComponent<CookieInfo>();
-
+        
         targetCookie = cookie.transform;
         movingToCookie = true;
     }
