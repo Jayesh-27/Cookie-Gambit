@@ -12,12 +12,9 @@ TagManager:
   - GameManager
   - NotEmpty
   - CookieInspector
-<<<<<<< Updated upstream
-=======
   - PoisonCookie
   - HealingPotion
   - HealingCookie
->>>>>>> Stashed changes
   layers:
   - Default
   - TransparentFX
