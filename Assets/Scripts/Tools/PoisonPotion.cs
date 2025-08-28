@@ -18,8 +18,6 @@ public class PoisonPotion : MonoBehaviour
     private float tiltDuration = 1.0f;
     private float tiltTimer = 0f;
 
-    private CookieInfo cookieInfo;
-
     private TypewriterEffect typewriter;
 
     void Awake()
@@ -38,6 +36,17 @@ public class PoisonPotion : MonoBehaviour
     public void ToolUsed(GameObject cookie)
     {
         if (cookie == null) return;
+        
+        // Get CookieInfo from the cookie that was passed in
+        CookieInfo targetCookieInfo = cookie.GetComponent<CookieInfo>();
+        if (targetCookieInfo == null)
+        {
+            Debug.LogError("No CookieInfo component found on " + cookie.name);
+            return;
+        }
+        
+        // Apply poison effect to the cookie
+        targetCookieInfo.ApplyEffect("poison");
         
         targetCookie = cookie.transform;
         movingToCookie = true;
@@ -75,7 +84,6 @@ public class PoisonPotion : MonoBehaviour
                 {
                     Debug.Log("💀 Poison Applied!");
                     returning = true; // fallback if no typewriter
-                    cookieInfo.ApplyEffect("poison");
                 }
             }
         }
