@@ -4,9 +4,9 @@ public class CookieInspector : MonoBehaviour
 {
     private Transform targetCookie;
     private Vector3 hoverOffset = new Vector3(0, 0.1f, 0.1f);
-    private float moveSpeed = 5f;
-    private float rotateSpeed = 5f;
-
+    private float moveSpeed = 2f;
+    private float rotateSpeed = 2f;
+    private PlayerManager S_PlayerManager;
     private bool movingToCookie = false;
     private bool returning = false;
 
@@ -31,6 +31,9 @@ public class CookieInspector : MonoBehaviour
     public void ToolUsed(GameObject cookie)
     {
         if (cookie == null) return;
+
+        S_PlayerManager = FindAnyObjectByType<PlayerManager>();
+        S_PlayerManager.SelectedObject = null;
 
         targetCookie = cookie.transform;
         movingToCookie = true;
@@ -75,7 +78,7 @@ public class CookieInspector : MonoBehaviour
             if (Vector3.Distance(transform.position, originalPos) < 0.01f)
             {
                 returning = false;
-                Destroy(gameObject); // ✅ destroy after returning
+                Destroy(gameObject); 
             }
         }
     }
@@ -84,8 +87,6 @@ public class CookieInspector : MonoBehaviour
     {
         Debug.Log("✅ Typing finished!");
         typewriter.OnTypingComplete -= ResetPos;
-
-        // Start returning
         returning = true;
     }
 }

@@ -1,8 +1,9 @@
+using System.Net;
 using UnityEngine;
 
 public class CookieInfo : MonoBehaviour, ICookie
 {
-    [SerializeField] private ShubhamPlayerManager S_PlayerManager;
+    [SerializeField] private PlayerManager S_PlayerManager;
 
     public enum CookieType { Normal, Poison, Healing, Golden }
     public enum CookieEffect { None, Poison, Healing, Immutable }
@@ -13,6 +14,7 @@ public class CookieInfo : MonoBehaviour, ICookie
 
     private void Awake()
     {
+        S_PlayerManager = FindFirstObjectByType<PlayerManager>();
         // Golden cookies are always immutable by default
         if (cookieType == CookieType.Golden)
         {
@@ -26,8 +28,6 @@ public class CookieInfo : MonoBehaviour, ICookie
 
     public void ClickedOnCookie()
     {
-        S_PlayerManager = FindFirstObjectByType<ShubhamPlayerManager>();
-
         if (S_PlayerManager != null && S_PlayerManager.SelectedObject != null)
         {
             // Pass the cookie gameObject to the selected tool
@@ -38,6 +38,40 @@ public class CookieInfo : MonoBehaviour, ICookie
         else
         {
             Debug.LogError("PlayerManager or SelectedObject is null!");
+        }
+    }
+    public void EatCookie()
+    {
+        int health = 0;
+        if (cookieType == CookieType.Golden)
+        {
+            health = S_PlayerManager.health = 4;
+            return;
+        }
+        switch (cookieEffect)
+        {
+            case CookieEffect.Poison:
+                S_PlayerManager.health -= 1;
+                break;
+
+            case CookieEffect.Healing:
+                S_PlayerManager.health += 1;
+                break;
+
+            case CookieEffect.None:
+                if (cookieType == CookieType.Normal)
+                {
+                    return;
+                }
+                else if (cookieType == CookieType.Poison)
+                {
+                    S_PlayerManager.health -= 1;
+                }
+                else if (cookieType == CookieType.Healing)
+                {
+                    S_PlayerManager.health += 1;
+                }
+                break;
         }
     }
     public void ApplyEffect(string effect)
@@ -51,7 +85,7 @@ public class CookieInfo : MonoBehaviour, ICookie
         switch (effect.ToLower())
         {
             case "poison":
-                if(cookieEffect != CookieEffect.Healing)
+                if (cookieEffect != CookieEffect.Healing)
                 {
                     cookieEffect = CookieEffect.Poison;
                 }
@@ -59,11 +93,11 @@ public class CookieInfo : MonoBehaviour, ICookie
                 {
                     cookieEffect = CookieEffect.None;
                 }
-                    Debug.Log($"{cookieType} cookie effect changed to Poison!");
+                Debug.Log($"{cookieType} cookie effect changed to Poison!");
                 break;
 
             case "healing":
-                if(cookieEffect != CookieEffect.Poison)
+                if (cookieEffect != CookieEffect.Poison)
                 {
                     cookieEffect = CookieEffect.Healing;
                 }

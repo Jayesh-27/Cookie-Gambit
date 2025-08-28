@@ -124,3 +124,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d0ccd21a7c70a478f1824cf5494ec7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwapTool
+  animationHeight: 0.2
+  animationDuration: 1
+  firstCookieRiseOffset: 0.05

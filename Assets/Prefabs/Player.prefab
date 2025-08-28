@@ -997,6 +997,7 @@ GameObject:
   - component: {fileID: 679171014180744304}
   - component: {fileID: 4316784365184445962}
   - component: {fileID: 4968424578283180395}
+  - component: {fileID: 8374488806944552207}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1034,12 +1035,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayersToolsManager
   tools:
-  - Rarity: 0
-    Prefab: {fileID: 5717355613166103732, guid: 44ef14613b9a21b43bb2bd240fdc876a, type: 3}
-  - Rarity: 0
+  - Rarity: 33
+    Prefab: {fileID: 7354036657982749082, guid: e8ea52c239f65cf43b3aac3a76bddbeb, type: 3}
+  - Rarity: 66
     Prefab: {fileID: 7354036657982749082, guid: 13d84e79edef8c04e84f551b392b6aa4, type: 3}
   - Rarity: 100
-    Prefab: {fileID: 7354036657982749082, guid: e8ea52c239f65cf43b3aac3a76bddbeb, type: 3}
+    Prefab: {fileID: 7354036657982749082, guid: 4f70104a1eecd6c47bfc6f99e2e9289f, type: 3}
   - Rarity: 0
     Prefab: {fileID: 7354036657982749082, guid: 8c041b581807aa445ab27bd5e390f281, type: 3}
   - Rarity: 0
@@ -1074,9 +1075,22 @@ MonoBehaviour:
   ToolsClickableTags:
   - CookieInspector
   - PoisonPotion
+  - SwapTool
   CookiesClickableTags:
   - NormalCookie
   - PosionCookie
   S_GameManager: {fileID: 0}
-  isTurn: 0
+  isTurn: 1
   SelectedObject: {fileID: 0}
+--- !u!114 &8374488806944552207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8836196843744028417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e067ab01e3fab7468bb3da8a7f55633, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
