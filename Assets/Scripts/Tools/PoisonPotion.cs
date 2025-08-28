@@ -97,6 +97,7 @@ public class PoisonPotion : MonoBehaviour
         // Return to original position
         if (returning)
         {
+            typewriter.stringArray = new string[] { "" };
             transform.position = Vector3.Lerp(transform.position, originalPos, Time.deltaTime * moveSpeed);
             transform.rotation = Quaternion.Slerp(transform.rotation, originalRot, Time.deltaTime * rotateSpeed);
 

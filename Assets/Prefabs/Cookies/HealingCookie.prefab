@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 3286458449899320094}
   - component: {fileID: 1217165383039636731}
   - component: {fileID: 1423249929652056264}
+  - component: {fileID: -707437697122843775}
   m_Layer: 0
-  m_Name: cookie_03
-  m_TagString: Untagged
+  m_Name: HealingCookie
+  m_TagString: HealingCookie
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -112,3 +113,18 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7201115054607575719, guid: 2aa6d608bbd7e4148bd9e7a40af9ef29, type: 3}
+--- !u!114 &-707437697122843775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4262544753925019590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2210b001c693d484fa1a277071f8f949, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CookieInfo
+  S_PlayerManager: {fileID: 0}
+  cookieType: 2
+  cookieEffect: 0
