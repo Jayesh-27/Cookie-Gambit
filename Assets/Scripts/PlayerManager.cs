@@ -16,7 +16,7 @@ public class PlayerManager : MonoBehaviour
     };
     [SerializeField] public int health = 4;
     [SerializeField] private GameManager S_GameManager;
-    [SerializeField] private bool isTurn = false;
+    [SerializeField] public bool isTurn = false;
     [SerializeField] public GameObject SelectedObject;
     private PlayerToolManager S_PlayerToolManager;
 

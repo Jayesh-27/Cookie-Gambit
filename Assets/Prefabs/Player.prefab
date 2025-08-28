@@ -998,6 +998,7 @@ GameObject:
   - component: {fileID: 4316784365184445962}
   - component: {fileID: 4968424578283180395}
   - component: {fileID: 8374488806944552207}
+  - component: {fileID: 8448270420002390081}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1013,7 +1014,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8836196843744028417}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 1.75}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1021,7 +1022,7 @@ Transform:
   - {fileID: 1007309068823616931}
   - {fileID: 6498177468907552773}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4316784365184445962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1081,7 +1082,7 @@ MonoBehaviour:
   - PoisonCookie
   health: 4
   S_GameManager: {fileID: 0}
-  isTurn: 1
+  isTurn: 0
   SelectedObject: {fileID: 0}
 --- !u!114 &8374488806944552207
 MonoBehaviour:
@@ -1095,3 +1096,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e067ab01e3fab7468bb3da8a7f55633, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &8448270420002390081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8836196843744028417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97d9eac83b5a0cd48b01ffc12b1f920d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerChairRotation
+  rotationSpeed: 2
+  zTiltRange: 20
+  gameManager: {fileID: 0}
+  playerManager: {fileID: 0}
