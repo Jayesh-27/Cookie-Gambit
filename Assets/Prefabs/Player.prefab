@@ -1034,8 +1034,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayersToolsManager
   tools:
+<<<<<<< Updated upstream
   - Rarity: 0
     Prefab: {fileID: 7354036657982749082, guid: 13d84e79edef8c04e84f551b392b6aa4, type: 3}
+=======
+>>>>>>> Stashed changes
   - Rarity: 100
     Prefab: {fileID: 7354036657982749082, guid: e8ea52c239f65cf43b3aac3a76bddbeb, type: 3}
   - Rarity: 0

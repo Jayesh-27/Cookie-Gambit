@@ -357,16 +357,24 @@ MonoBehaviour:
       serializedVersion: 2
       x: 0
       y: 21
+<<<<<<< Updated upstream
       width: 963.60004
       height: 382.6
     m_Scale: {x: 0.4428241, y: 0.4428241}
     m_Translation: {x: 481.80002, y: 191.3}
+=======
+      width: 1205
+      height: 580
+    m_Scale: {x: 0.6712963, y: 0.6712963}
+    m_Translation: {x: 602.5, y: 290}
+>>>>>>> Stashed changes
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
+<<<<<<< Updated upstream
       x: -1088.0167
       y: -432
       width: 2176.0334
@@ -379,6 +387,13 @@ MonoBehaviour:
       width: 1795.0344
       height: 864
     m_MinimalGUI: 1
+=======
+      x: -897.5172
+      y: -432
+      width: 1795.0344
+      height: 864
+    m_MinimalGUI: 1
+>>>>>>> Stashed changes
   m_defaultScale: 0.6712963
   m_LastWindowPixelSize: {x: 1205, y: 601}
   m_ClearInEditMode: 1
@@ -413,7 +428,11 @@ MonoBehaviour:
     width: 206.2
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     height: 403.6
+=======
+    height: 451.6
+>>>>>>> Stashed changes
 =======
     height: 451.6
 >>>>>>> Stashed changes
@@ -487,7 +506,11 @@ MonoBehaviour:
     width: 963.60004
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     height: 403.6
+=======
+    height: 451.6
+>>>>>>> Stashed changes
 =======
     height: 451.6
 >>>>>>> Stashed changes
@@ -1148,7 +1171,11 @@ MonoBehaviour:
   m_Position:
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     m_Target: {x: 0, y: 0, z: 0}
+=======
+    m_Target: {x: -1.3105295, y: -6.1719155, z: 20.099728}
+>>>>>>> Stashed changes
 =======
     m_Target: {x: -1.3105295, y: -6.1719155, z: 20.099728}
 >>>>>>> Stashed changes
@@ -1204,7 +1231,11 @@ MonoBehaviour:
   m_Rotation:
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     m_Target: {x: -0.08717229, y: 0.89959055, z: -0.21045254, w: -0.3726226}
+=======
+    m_Target: {x: -0.16655242, y: 0.030461552, z: -0.005141573, w: -0.98556626}
+>>>>>>> Stashed changes
 =======
     m_Target: {x: -0.16655242, y: 0.030461552, z: -0.005141573, w: -0.98556626}
 >>>>>>> Stashed changes
@@ -1216,7 +1247,11 @@ MonoBehaviour:
   m_Size:
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     m_Target: 10
+=======
+    m_Target: 11.674986
+>>>>>>> Stashed changes
 =======
     m_Target: 11.674986
 >>>>>>> Stashed changes
@@ -1332,6 +1367,9 @@ MonoBehaviour:
     m_LastClickedID: 59000
     m_ExpandedIDs: 0000000090e7000092e7000094e7000096e70000
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1365,7 +1403,11 @@ MonoBehaviour:
     m_LastClickedID: 0
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     m_ExpandedIDs: 
+=======
+    m_ExpandedIDs: 0000000090e7000092e7000094e7000096e70000
+>>>>>>> Stashed changes
 =======
     m_ExpandedIDs: 0000000090e7000092e7000094e7000096e70000
 >>>>>>> Stashed changes
@@ -1436,9 +1478,15 @@ MonoBehaviour:
     x: 0
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     y: 515.2
     width: 1171.8
     height: 254.80002
+=======
+    y: 501.6
+    width: 1171.8
+    height: 206.80002
+>>>>>>> Stashed changes
 =======
     y: 501.6
     width: 1171.8

@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 9149290866337425779}
   - component: {fileID: 939970036313893478}
   - component: {fileID: 8269817016763464692}
+  - component: {fileID: -7567181806970202269}
   m_Layer: 0
   m_Name: PoisonCookie
-  m_TagString: Untagged
+  m_TagString: PoisonCookie
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -112,3 +113,18 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 2887687754825025172, guid: 2aa6d608bbd7e4148bd9e7a40af9ef29, type: 3}
+--- !u!114 &-7567181806970202269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1781602938422032868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2210b001c693d484fa1a277071f8f949, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CookieInfo
+  S_PlayerManager: {fileID: 0}
+  cookieType: 1
+  cookieEffect: 0
